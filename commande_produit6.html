@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+    <html>
+         <head>
+            <link href="style2.css"reL="stylesheet">
+             <script src="validation.js"></script>
+        <title>Product Order Page </title>
+
+    </head>
+    <body>
+       <h1>Order Product</h1>
+       <form action="command_produit.php" method="POST" onsubmit="return Validation_order()">
+        <table width="100" >
+            
+        <tr>
+            <td rowspan="6"><img src="6.jpg"width="300"height="300"></td>
+            <td>Saller name:</td>
+            <td><input type="text"name="vendeur"value="11teachbrother"readonly> </td>
+        </tr>
+        <tr>
+           
+            <td>Price:</td>
+            <td><input type="text"name="price"value="1200DA"readonly> </td>
+        </tr>
+        <tr>
+           
+            <td>Ref:</td>
+            <td><input type="text"name="ref"value="m15000"readonly></td>
+        </tr>
+        <tr>
+        
+            <td>Quantity:</td>
+            <td><select id="quantity"  name="quantity">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>
+        </td>
+        </tr>
+        <tr>
+           
+            <td>Size:</td>
+            <td><input type="radio"name="size"value="Mini">Mini
+                <input type="radio"name="size"value="Full">Full
+            </td>
+        </tr>
+        <tr>
+          
+            <td></td>
+            <td><input type="submit"name="send"></td>
+        </tr>
+
+        </table>
+    </form>
+
+    </body>
+
+
+</html>

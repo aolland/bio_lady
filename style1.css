@@ -1,0 +1,49 @@
+body{
+        background-image : url("27.jpg");
+        background-size: cover;
+        background-repeat: repeat;
+       }
+       table{
+        margin-left: auto;
+        margin-right: auto;
+        background-color: #FFF0F5;
+        text-align:center;
+        border: solid;color: #DB7093;
+        border-radius: 30px;
+       }
+       h1{
+text-align:center;
+color: #DB7093;
+}
+input[type="submit"],button {
+    background: #DB7093;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    color: white;
+    width: 48%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="submit"],button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+input[type="reset"],button {
+    background:#DB7093;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    width: 48%;
+    cursor: pointer;
+    transition: 0.3s;
+    color: white;
+}
+input[type="reset"],button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+img{
+    border-radius: 50%;
+}

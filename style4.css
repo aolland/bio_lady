@@ -1,0 +1,50 @@
+body{
+            background-image: url(24.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    
+  table{
+background-color: #FFF0F5;
+padding: 30px;
+border: solid ;color: #8B008B;
+font-size: 40px ,20px;
+margin-left:auto;
+margin-right: auto;
+text-align: center;
+border-radius: 30px;
+}
+h1{
+        text-align: center;
+        color: hsl(300, 100%, 25%);
+}
+input[type="submit"],button {
+    background: #D8BFD8;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    color: #8B008B;
+    width: 48%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="submit"],button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+input[type="reset"],button {
+    background:#D8BFD8;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    width: 48%;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #8B008B;
+}
+input[type="reset"],button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}

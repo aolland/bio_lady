@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="style4.css"rel="stylesheet">
+        <script src="validation.js"></script>
+      
+        <title> Account Creation Page </title>
+    </head>
+    <body>
+        <h1>Create an Account</h1>
+        <form method="POST" action="inscription.php" onsubmit="return Validation_infos()">
+        <table width="30%">
+           
+           
+             <tr>
+                <td>First name:</td>
+                <td><input type="text" id="prenom" name="prenom"></td>
+            </tr>
+             <tr>
+                <td>Last name:</td>
+                <td><input type="text" id="nom" name="nom"></td>
+               
+            </tr>
+             <tr>
+                <td>Age:</td>
+                <td><input type="text" id="age" name="age"></td>
+            </tr>
+             <tr>
+                <td>Wilaya:</td>
+                <td><select id="wilaya" name="wilaya">
+                    <option value="adrar">Adrar</option>
+                    <option value="chlef">Chlef</option>
+                    <option value="laghouat">Laghouat</option>
+                    <option value="oum_el_bouaghi">Oum_el_bouaghi</option>
+                    <option value="batna">Batna</option>
+                    <option value="bejaia">Bejaia</option>
+                    <option value="biskra">Biskra</option>
+                    <option value="bechar">Bechar</option>
+                    <option value="blida">Blida</option>
+                    <option value="bouira">Bouira</option>
+                    <option value="tamanrasset">Tamanrasset</option>
+                    <option value="tebessa">Tebessa</option>
+                    <option value="tlemcen">Tlemcen</option>
+                    <option value="tiaret">Tiaret</option>
+                    <option value="tizi_ouzou">Tizi ouzou</option>
+                    <option value="algiers">Algiers</option>
+                    <option value="djelfa">Djelfa</option>
+                    <option value="jijel">Jijel</option>
+                    <option value="setif">Setif</option>
+                    <option value="saida">Saida</option>
+                    <option value="skikda">Skikda</option>
+                    <option value="sidi_bel_abbes">Sidi_bel_abbes</option>
+                    <option value="annaba">Annaba</option>
+                    <option value="guelma">Guelma</option>
+                    <option value="constantine">Constantine</option>
+                    <option value="medea">Medea</option>
+                    <option value="mostaganem">Mostaganem</option>
+                    <option value="msila">Msila</option>
+                    <option value="mascara">Mascara</option><option value="ouargla">Ouargla</option>
+                    <option value="oran">Oran</option>
+                    <option value="el_bayadh">El_bayadh</option>
+                    <option value="illizi">Illizi</option>
+                    <option value="bordj_bou_arreridj">Bordj_bou_arreridj</option>
+                    <option value="boumerdes">Boumerdes</option>
+                    <option value="el_tarf">El_tarf</option>
+                    <option value="tindouf">Tindouf</option>
+                    <option value="tissemsilt">Tissemsilt</option>
+                    <option value="el_oued">El_oued</option>
+                    <option value="khenchela">Khenchela</option>
+                    <option value="souk_ahras">Souk_ahras</option>
+                    <option value="tipaza">Tipaza</option>
+                    <option value="mila">Mila</option>
+                    <option value="ain_defla">Ain_defla</option>
+                    <option value="naama">Naama</option>
+                    <option value="ain_temouchent">Ain_temouchent</option>
+                    <option value="ghardaia">Ghardaia</option>
+                    <option value="relizane">Relizane</option>
+                    <option value="timimoun">Timimoun</option>
+                    <option value="bordj_badji_mokhtar">Bordj_badji_mokhtar</option>
+                    <option value="ouled_djellal">ouled_djellal</option>
+                    <option value="beni_abbes">beni abbes</option>
+                    <option value="in_salah">In_salah</option>
+                    <option value="in_guezzam">In_guezzam</option>
+                    <option value="touggourt">Touggourt</option>
+                    <option value="djanet">Djanet</option>
+                    <option value="el_mghair">El_mghair</option>
+                    <option value="el_meniaa">El_meniaa</option>
+                    <option value="aflou">Aflou</option>
+                    <option value="el_abiodh_sidi_cheikh">El_abiodh_sidi_cheikh</option>
+                    <option value="el_aricha">El_aricha</option>
+                    <option value="el_kantara">El_kantara</option>
+                    <option value="barika">Barika</option>
+                    <option value="bou_saada">Bousaada</option>
+                    <option value="bir_el_ater">Bir_el_ater</option>
+                    <option value="ksar_el_boukhari">Ksar_el_boukhari</option>
+                    <option value="ksar_chellala">Ksar_chellala</option>
+                    <option value="ain_oussara">Ain oussara</option>
+                    <option value="messaad">Messaad</option>
+                    </select>
+                </td>
+            </tr>
+             <tr>
+                <td>Phone number:</td>
+                <td><input type="tel" id="phone" name="phone"></td>
+            </tr>
+            <tr>
+    <td>Email:</td>
+    <td><input type="email" id="mail" name="mail"></td>
+</tr>
+             <tr>
+                <td>Address:</td>
+                <td><textarea id="address" cols="20" rows="5" name="address"></textarea></td>
+            </tr>
+             <tr>
+                <td>Password:</td>
+                <td><input type="password" id="password" name="password"></td>
+            </tr>
+             <tr>
+                <td>Confirm password:</td>
+                <td><input type="password" id="confirm" name="confirm"></td>
+            </tr>
+             <tr>
+                <td>Gender:</td>
+                <td><input type="radio"name="gender"value="w">Women
+                <input type="radio"name="gender"value="m">Men  </td>
+            </tr>
+             <tr>
+                <td></td>
+                <td></td>
+            </tr>
+             <tr>
+                <td><input type="submit"value="send"></td>
+                <td><input type="reset"value="clear"> </td>
+            </tr>
+          
+        </table>
+         </form>
+    </body>
+    
+</html>
